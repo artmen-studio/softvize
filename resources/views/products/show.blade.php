@@ -27,12 +27,12 @@
             </select>
 
             <div class="price-row">
-                <div>
+                <div x-show="breakdown.savings_pence > 0">
                     <div class="muted">List price</div>
                     <div class="base" x-text="breakdown.base_formatted"></div>
                 </div>
-                <div style="text-align:right;">
-                    <div class="muted">You pay</div>
+                <div style="text-align:right; margin-left:auto;">
+                    <div class="muted" x-text="breakdown.savings_pence > 0 ? 'You pay' : 'Price'"></div>
                     <div class="final" x-text="breakdown.final_formatted"></div>
                 </div>
             </div>

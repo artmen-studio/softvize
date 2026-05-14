@@ -93,12 +93,6 @@ class DatabaseSeeder extends Seeder
             'price_pence' => 8500,
         ]);
 
-        $standard = Customer::create([
-            'name' => 'Standard Shopper',
-            'email' => 'standard@example.com',
-            'is_special' => false,
-        ]);
-
         $special = Customer::create([
             'name' => 'Loyalty Member',
             'email' => 'loyalty@example.com',
