@@ -37,6 +37,20 @@ class DatabaseSeeder extends Seeder
             'price_pence' => 24900,
         ]);
 
+        Product::create([
+            'category_id' => $electronics->id,
+            'title' => 'Bluetooth Smart Speaker',
+            'description' => 'Portable speaker with 360-degree sound and 12-hour battery life.',
+            'price_pence' => 7999,
+        ]);
+
+        Product::create([
+            'category_id' => $electronics->id,
+            'title' => 'USB-C Docking Station',
+            'description' => 'Eight-port hub with dual 4K HDMI output, Ethernet, and 100W passthrough charging.',
+            'price_pence' => 6499,
+        ]);
+
         $novel = Product::create([
             'category_id' => $books->id,
             'title' => 'The Pragmatic Programmer',
@@ -52,10 +66,31 @@ class DatabaseSeeder extends Seeder
         ]);
 
         Product::create([
+            'category_id' => $books->id,
+            'title' => 'Clean Code',
+            'description' => 'A handbook of agile software craftsmanship by Robert C. Martin.',
+            'price_pence' => 3250,
+        ]);
+
+        Product::create([
+            'category_id' => $books->id,
+            'title' => 'Designing Data-Intensive Applications',
+            'description' => 'The big ideas behind reliable, scalable, and maintainable systems by Martin Kleppmann.',
+            'price_pence' => 4200,
+        ]);
+
+        Product::create([
             'category_id' => $clothing->id,
             'title' => 'Organic Cotton T-Shirt',
             'description' => 'GOTS-certified organic cotton, ethically produced.',
             'price_pence' => 2500,
+        ]);
+
+        Product::create([
+            'category_id' => $clothing->id,
+            'title' => 'Merino Wool Hoodie',
+            'description' => 'Mid-weight merino hoodie, naturally odour-resistant, suitable year-round.',
+            'price_pence' => 8500,
         ]);
 
         $standard = Customer::create([
